@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T15:08:09.793Z",
-  "sourceCount": 265,
+  "generatedAt": "2027-01-01T15:12:24.346Z",
+  "sourceCount": 267,
   "movies": [
     {
       "queriedTitle": "Hancock",
@@ -7334,6 +7334,60 @@
       "totalSeasons": null,
       "schema": 2,
       "fetchedAt": "2026-10-13T15:10:52.800Z"
+    },
+    {
+      "queriedTitle": "72 Hours",
+      "ok": true,
+      "title": "72 Hours",
+      "year": 2026,
+      "imdbID": "tt36304003",
+      "imdbRating": 5.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTRkOTUxZDctOThmNC00ZWVkLTljMjMtNGVjYjVmMDFkZmMyXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Kevin Hart",
+        "Marcello Hernández",
+        "Mason Gooding"
+      ],
+      "director": "Tim Story",
+      "runtimeMinutes": 105,
+      "plot": "A 40-year-old executive ends up at a three-day bachelor party with twenty-somethings after being mistakenly included in their chat group.",
+      "rated": "R",
+      "type": "movie",
+      "released": "24 Jul 2026",
+      "totalSeasons": null,
+      "schema": 2,
+      "fetchedAt": "2027-01-01T15:12:23.777Z"
+    },
+    {
+      "queriedTitle": "wildwood",
+      "ok": true,
+      "title": "Wildwood",
+      "year": 2026,
+      "imdbID": "tt2056785",
+      "imdbRating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "director": "Travis Knight",
+      "runtimeMinutes": 130,
+      "plot": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+      "rated": "PG-13",
+      "type": "movie",
+      "released": "23 Oct 2026",
+      "totalSeasons": null,
+      "schema": 2,
+      "fetchedAt": "2027-01-01T15:12:24.094Z"
     }
   ]
 }
